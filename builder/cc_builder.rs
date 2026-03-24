@@ -765,7 +765,6 @@ impl CcBuilder {
                 cc_build.define("AWS_LC_URANDOM_NEEDS_U32", Some("1"));
             }
         }
-        self.memcmp_check();
     }
 }
 
